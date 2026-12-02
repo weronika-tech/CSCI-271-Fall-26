@@ -1,1 +1,28 @@
+#include <iostream>
+#include <string>
+#include <vector>
+using namespace std;
 
+int main() {
+    vector<string> names = {"Weronika", "Valencia", "Rio"};
+    string target;
+    int position = -1;
+
+    cout << "Search for: ";
+    getline(cin, target);
+
+    for (int i = 0; i < names.size(); i++) {
+        if (names[i] == target) {
+            position = i;
+            break;
+        }
+    }
+
+    if (position != -1) {
+        cout << "Found at index " << position << endl;
+    } else {
+        cout << "Not found" << endl;
+    }
+
+    return 0;
+}
